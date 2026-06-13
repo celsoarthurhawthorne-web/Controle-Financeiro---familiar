@@ -1,0 +1,8 @@
+{
+  "name": "Orçamento Familiar",
+  "description": "Controle de orçamento familiar completo para acompanhar ganhos e gastos mensais de forma simples e intuitiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
